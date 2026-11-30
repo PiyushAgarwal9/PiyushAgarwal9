@@ -65,9 +65,9 @@ Four sole-authored, peer-reviewed papers in 2026 · Two published, two accepted.
 </tr>
 </table>
 
-## Selected AI systems
+## AI systems I've built
 
-Selected independent and professional work. Private demos on request.
+Independent and professional work. Private demos on request.
 
 <table>
 <tr>
@@ -76,46 +76,56 @@ Selected independent and professional work. Private demos on request.
 <h3>Agentic Conversational AI</h3>
 <sub><b>ARTH</b></sub><br><br>
 <img src="assets/diagram-0.svg" width="360" alt="Agentic Conversational AI diagram"><br>
-<sub>Demo on request</sub>
+<sub>Demo on request</sub><br>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
 </td>
 <td width="50%" valign="top">
 <img src="assets/icon-05.svg" width="34" height="34" alt=""><br>
 <h3>Language Identification (LID) for Indian Languages</h3>
 <sub><b>Bhasha LID</b></sub><br><br>
 <img src="assets/diagram-1.svg" width="360" alt="Language Identification (LID) for Indian Languages diagram"><br>
-<sub>Demo on request</sub>
+<sub>Demo on request</sub><br>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
 </td>
 </tr>
+</table>
+<table>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/icon-03.svg" width="34" height="34" alt=""><br>
 <h3>AI Guardrails: Safety &amp; Fairness</h3>
 <sub><b>BankShield Guardrails</b></sub><br><br>
 <img src="assets/diagram-2.svg" width="360" alt="AI Guardrails: Safety &amp; Fairness diagram"><br>
-<sub>Demo on request</sub>
+<sub>Demo on request</sub><br>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
 </td>
 <td width="50%" valign="top">
 <img src="assets/icon-06.svg" width="34" height="34" alt=""><br>
 <h3>Voice AI for Hinglish</h3>
 <sub><b>MIRA</b></sub><br><br>
 <img src="assets/diagram-3.svg" width="360" alt="Voice AI for Hinglish diagram"><br>
-<sub>Demo on request</sub>
+<sub>Demo on request</sub><br>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
 </td>
 </tr>
+</table>
+<table>
 <tr>
 <td width="50%" valign="top">
 <img src="assets/icon-07.svg" width="34" height="34" alt=""><br>
 <h3>AI Evaluation &amp; Gold Test Generation</h3>
 <sub><b>EvalStudio</b></sub><br><br>
 <img src="assets/diagram-4.svg" width="360" alt="AI Evaluation &amp; Gold Test Generation diagram"><br>
-<sub>Demo on request</sub>
+<sub>Demo on request</sub><br>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
 </td>
 <td width="50%" valign="top">
 <img src="assets/icon-08.svg" width="34" height="34" alt=""><br>
 <h3>Retrieval &amp; Grounded Question Answering</h3>
 <sub><b>PropSight</b></sub><br><br>
 <img src="assets/diagram-5.svg" width="360" alt="Retrieval &amp; Grounded Question Answering diagram"><br>
-<sub>Demo on request</sub>
+<sub>Demo on request</sub><br>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
 </td>
 </tr>
 </table>
@@ -130,30 +140,52 @@ Selected independent and professional work. Private demos on request.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/icon-02.svg" width="34" height="34" alt=""><br><b>AI intelligence</b><br>Custom AI models · LLM-powered SaaS · Agentic workflows</td>
-<td width="50%" valign="top"><img src="assets/icon-08.svg" width="34" height="34" alt=""><br><b>Platforms &amp; infrastructure</b><br>APIs · SDKs · ML and data platforms</td>
+<td width="50%" valign="top">
+<img src="assets/icon-01.svg" width="34" height="34" alt=""><br>
+<h3>Copilots &amp; MCP plugins</h3>
+<p>Conversational copilots over enterprise data and research literature · MCP plugins &amp; connectors for ChatGPT and Claude</p>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
+</td>
+<td width="50%" valign="top">
+<img src="assets/icon-02.svg" width="34" height="34" alt=""><br>
+<h3>Custom AI models</h3>
+<p>Grammar correction · Paraphrasing · AI-generated text detection</p>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
+</td>
 </tr>
+</table>
+<table>
 <tr>
-<td width="50%" valign="top"><img src="assets/icon-01.svg" width="34" height="34" alt=""><br><b>AI applications</b><br>B2B and B2C SaaS · Web and desktop apps</td>
-<td width="50%" valign="top"><img src="assets/icon-09.svg" width="34" height="34" alt=""><br><b>Integrations &amp; ecosystems</b><br>Microsoft Word add-ins · Browser extensions</td>
+<td width="50%" valign="top">
+<img src="assets/icon-09.svg" width="34" height="34" alt=""><br>
+<h3>Manuscript compliance checks</h3>
+<p>AI checks that flag manuscript issues before journal submission</p>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
+</td>
+<td width="50%" valign="top">
+<img src="assets/icon-10.svg" width="34" height="34" alt=""><br>
+<h3>SDKs, add-ins &amp; extensions</h3>
+<p>Grammar AI SDKs and APIs · Microsoft Word add-ins · Browser extensions</p>
+<img src="assets/spacer.svg" width="375" height="1" alt="">
+</td>
 </tr>
 </table>
 
 ## Research interests
 
 <table>
-<tr><td width="50%"><img src="assets/icon-05.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Multilingualism and Cross-Lingual NLP</td><td width="50%"><img src="assets/icon-01.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Code-Mixing and Indic Languages</td></tr>
-<tr><td width="50%"><img src="assets/icon-01.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; LLM Agents</td><td width="50%"><img src="assets/icon-01.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Dialogue and Interactive Systems</td></tr>
-<tr><td width="50%"><img src="assets/icon-03.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; AI Safety; Ethics, Bias, and Fairness</td><td width="50%"><img src="assets/icon-07.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; LLM Evaluation; Resources and Evaluation</td></tr>
-<tr><td width="50%"><img src="assets/icon-04.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Interpretability and Analysis of Models</td><td width="50%"><img src="assets/icon-06.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Spoken Language Understanding</td></tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/icon-05.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Multilingualism and Cross-Lingual NLP<br><img src="assets/icon-01.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; LLM Agents<br><img src="assets/icon-03.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; AI Safety; Ethics, Bias, and Fairness<br><img src="assets/icon-04.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Interpretability and Analysis of Models</td>
+<td width="50%" valign="top"><img src="assets/icon-01.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Code-Mixing and Indic Languages<br><img src="assets/icon-01.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Dialogue and Interactive Systems<br><img src="assets/icon-07.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; LLM Evaluation; Resources and Evaluation<br><img src="assets/icon-06.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; Spoken Language Understanding</td>
+</tr>
 </table>
 
 ## About
 
-<img src="assets/icon-09.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>Principal Product Manager, Conversational AI · IDFC FIRST Bank</b><br>
-<img src="assets/icon-09.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>Previously Lead AI Product Manager · Trinka AI</b><br>
-<img src="assets/icon-10.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>Reviewer · W-NUT 2026</b><br>
-<img src="assets/icon-11.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>MBA · Singapore Management University</b><br>
-<img src="assets/icon-11.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>B.Tech, Electronics &amp; Communication · SASTRA University</b><br>
+<img src="assets/icon-11.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>Principal Product Manager, Conversational AI · IDFC FIRST Bank</b><br>
+<img src="assets/icon-11.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>Previously Lead AI Product Manager · Trinka AI</b><br>
+<img src="assets/icon-12.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>Reviewer · W-NUT 2026</b><br>
+<img src="assets/icon-13.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>MBA · Singapore Management University</b><br>
+<img src="assets/icon-13.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>B.Tech, Electronics &amp; Communication · SASTRA University</b><br>
 <img src="assets/icon-01.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>SMU MBA alumni leadership · India</b><br>
 <img src="assets/icon-01.svg" width="28" height="28" align="absmiddle" alt="">&nbsp; <b>Mumbai, India</b><br>
