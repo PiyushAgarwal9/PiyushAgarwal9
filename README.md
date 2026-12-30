@@ -20,7 +20,11 @@ Four sole-authored, peer-reviewed papers in 2026 · Two published, two accepted.
 <h3>Where Does Noise Robustness Live?</h3>
 <sub><b>W-NUT at EMNLP 2026  ·  Published</b></sub>
 <p>What makes code-mixed NLU robust?</p>
-<img src="assets/findings-0.svg" width="760" alt="Key findings: Temperature zero is not fully deterministic  Up to ~3% of verdicts flip across identical runs.    Fine-tuning can make text normalization redundant  Replicated on Hinglish-TOP (6,513 examples).    The LLM arbiter carries much of the noise robustness  Removing it costs 19.4 percentage points in adversarial accuracy (73.9% → 54.5%).">
+<ul>
+<li><b>Temperature zero is not fully deterministic.</b> Up to ~3% of verdicts flip across identical runs.</li>
+<li><b>Fine-tuning can make text normalization redundant.</b> Replicated on Hinglish-TOP (6,513 examples).</li>
+<li><b>The LLM arbiter carries much of the noise robustness.</b> Removing it costs 19.4 percentage points in adversarial accuracy (73.9% → 54.5%).</li>
+</ul>
 <p><a href="https://aclanthology.org/2026.wnut-1.26/">Paper</a></p>
 </td>
 </tr>
@@ -33,7 +37,11 @@ Four sole-authored, peer-reviewed papers in 2026 · Two published, two accepted.
 <h3>BankShield: Fairness-Aware Safety Guardrails</h3>
 <sub><b>FinNLP at EMNLP 2026  ·  Published</b></sub>
 <p>Can guardrails detect bias without blocking legitimate requests?</p>
-<img src="assets/findings-1.svg" width="760" alt="Key findings: Safety detection drops across languages  Detection: 81.6% English vs 42.6% Devanagari Hindi.    Guardrails struggle to distinguish bias from legitimate requests  Best of six guards: 37.5% correct matched pairs.    Identity consistency does not guarantee bias detection  BankShield: 0% benign identity-swap flips; 66.7% bias catch.">
+<ul>
+<li><b>Safety detection drops across languages.</b> Detection: 81.6% English vs 42.6% Devanagari Hindi.</li>
+<li><b>Guardrails struggle to distinguish bias from legitimate requests.</b> Best of six guards: 37.5% correct matched pairs.</li>
+<li><b>Identity consistency does not guarantee bias detection.</b> BankShield: 0% benign identity-swap flips; 66.7% bias catch.</li>
+</ul>
 <p><a href="https://aclanthology.org/2026.finnlp-1.21/">Paper</a></p>
 </td>
 </tr>
@@ -46,7 +54,11 @@ Four sole-authored, peer-reviewed papers in 2026 · Two published, two accepted.
 <h3>Stable and Sensitive?</h3>
 <sub><b>ICON 2026  ·  Accepted</b></sub>
 <p>Do models distinguish rephrasing from changes in intent?</p>
-<img src="assets/findings-2.svg" width="760" alt="Key findings: Changing the wording can change the model’s decision  9–23% of same-intent rephrasings changed outputs.    Translation is not a reliable shortcut  Translate-then-classify showed no consistent gain.    Romanized Tamil remains harder for LLMs  All tested LLMs scored lower; strongest model lost 6.9 points.">
+<ul>
+<li><b>Changing the wording can change the model’s decision.</b> 9–23% of same-intent rephrasings changed outputs.</li>
+<li><b>Translation is not a reliable shortcut.</b> Translate-then-classify showed no consistent gain.</li>
+<li><b>Romanized Tamil remains harder for LLMs.</b> All tested LLMs scored lower; strongest model lost 6.9 points.</li>
+</ul>
 
 </td>
 </tr>
@@ -59,7 +71,11 @@ Four sole-authored, peer-reviewed papers in 2026 · Two published, two accepted.
 <h3>FinConvBench and FinConvLID</h3>
 <sub><b>ICON 2026  ·  Accepted</b></sub>
 <p>Can AI identify Indian languages written in Roman script?</p>
-<img src="assets/findings-3.svg" width="760" alt="Key findings: Existing language detectors struggle with romanized Indian languages  9.2–41.4% accuracy vs 97.7–99.7% on native script.    Accurate language identification can run on CPU  95% exact accuracy on 10,997 scored messages; 0.15 ms/message.    High benchmark accuracy hides real-world language gaps  Hindi-English 92.3%; Tamil-English 53.8%; Kannada-English 38.0%.">
+<ul>
+<li><b>Existing language detectors struggle with romanized Indian languages.</b> 9.2–41.4% accuracy vs 97.7–99.7% on native script.</li>
+<li><b>Accurate language identification can run on CPU.</b> 95% exact accuracy on 10,997 scored messages; 0.15 ms/message.</li>
+<li><b>High benchmark accuracy hides real-world language gaps.</b> Hindi-English 92.3%; Tamil-English 53.8%; Kannada-English 38.0%.</li>
+</ul>
 
 </td>
 </tr>
